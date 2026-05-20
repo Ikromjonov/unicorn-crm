@@ -1,0 +1,7 @@
+node_modules/
+database/unicorncrm.db
+uploads/
+.env
+*.log
+database/*.db-shm
+database/*.db-wal
